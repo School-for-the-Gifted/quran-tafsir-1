@@ -49,11 +49,11 @@
       '<path d="M8 10V7a4 4 0 018 0v3"/></svg></div>' +
       '<h2 style="font-size:20px;color:#0e4636;margin:0 0 6px;font-weight:700">' + msg + "</h2>" +
       '<p style="font-size:13.5px;color:#6b7d74;line-height:1.85;margin:0 0 18px">' + sub + "</p>" +
-      '<a href="بوابة-الطالب.html" style="display:inline-block;padding:11px 24px;border-radius:11px;' +
+      '<a href="../بوابة-الطالب.html" style="display:inline-block;padding:11px 24px;border-radius:11px;' +
       'background:linear-gradient(180deg,#17795c,#0b3d2e);color:#fff;text-decoration:none;' +
       'font-size:14px;font-weight:700">رجوع إلى بوابة الطالب</a>' +
       '<div style="margin-top:14px;font-size:12px;color:#9a8b5c">' +
-      '<a href="index.html" style="color:#7b6b3a;text-decoration:none">الرئيسية</a></div>' +
+      '<a href="../index.html" style="color:#7b6b3a;text-decoration:none">الرئيسية</a></div>' +
       "</div></div>";
     var done = false;
     function paint() {

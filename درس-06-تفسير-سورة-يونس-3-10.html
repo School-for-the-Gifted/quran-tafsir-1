@@ -134,20 +134,97 @@ footer{flex-shrink:0;display:flex;align-items:center;gap:10px;padding:10px 16px;
   footer{gap:6px;padding:9px 10px}.nav span{display:none}.nav{padding:9px 12px}
   .ay{padding:12px 13px 48px}.ay .num{width:26px;height:26px;font-size:11px}
 }
+/* QPT-AUDIO */
+/* QPT-MUSHAF */
+.mush{width:100%;max-width:1080px;margin:0 auto;background:
+  radial-gradient(120% 140% at 50% 0%,rgba(201,162,39,.13),rgba(255,255,255,0) 60%),
+  linear-gradient(180deg,rgba(255,255,255,.055),rgba(255,255,255,.02));
+  border:1px solid rgba(201,162,39,.34);border-radius:18px;padding:clamp(16px,2.6vw,30px)}
+.mush .txt{font-family:'AmiriX',"Amiri",serif;text-align:justify;text-align-last:center;
+  font-size:clamp(17px,2.5vw,27px);line-height:2.55;color:#fff;direction:rtl}
+.mush .v{border-radius:8px;padding:0 3px;transition:background .3s,color .3s}
+.mush .v.cur{background:rgba(201,162,39,.26);color:#fff9e6;box-shadow:0 0 0 1px rgba(201,162,39,.5) inset}
+.mush .vnum{font-size:.62em;color:var(--goldl);border:1px solid rgba(201,162,39,.6);
+  border-radius:50%;padding:1px 4px;margin:0 3px;vertical-align:3px}
+.qctl{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:0 0 14px}
+.qctl .big{display:flex;align-items:center;gap:9px;padding:10px 20px;border-radius:30px;
+  background:linear-gradient(120deg,var(--gold),#e2c35c);color:#20180a;font-weight:700;font-size:14px}
+.qctl .big svg{width:16px;height:16px}
+.qctl .mt{font-size:12.5px;color:var(--goldl);opacity:.9}
+.qctl .bar{flex:1;min-width:120px;height:5px;border-radius:4px;background:rgba(255,255,255,.16);overflow:hidden}
+.qctl .bar i{display:block;height:100%;width:0;background:var(--gold);transition:.3s}
+.qctl .clk{font-size:12px;color:#cfe0d7;font-variant-numeric:tabular-nums}
+.scr{display:flex;gap:10px;overflow-x:auto;padding:4px 0 2px;margin-top:12px}
+.scr b{flex-shrink:0;font-size:11.5px;font-weight:600;color:#cfe0d7;padding:5px 11px;border-radius:16px;
+  border:1px solid rgba(255,255,255,.18);cursor:pointer}
+.scr b.cur{background:var(--gold);color:#20180a;border-color:var(--gold)}
+
+.ovw{display:flex;flex-direction:column;gap:9px;margin-top:6px;overflow:auto;max-height:62vh;width:100%}
+.ov{display:flex;gap:11px;align-items:flex-start;background:rgba(255,255,255,.045);
+  border:1px solid rgba(201,162,39,.22);border-radius:12px;padding:10px 13px}
+.ov .num{flex-shrink:0;width:28px;height:28px;border-radius:50%;border:1px solid var(--gold);
+  display:grid;place-items:center;font-size:12px;color:var(--goldl);background:rgba(201,162,39,.12)}
+.ov .qt{font-family:'AmiriX',"Amiri",serif;font-size:clamp(14px,2.1vw,19px);line-height:1.95;color:#fff}
+.tnext{margin-top:12px;font-size:12.5px;color:var(--goldl);opacity:.85}
+.qnow{margin:2px 0 12px;font-size:12.5px;color:var(--goldl);opacity:.9}
+.ay{cursor:pointer}
+.ay .hint{position:absolute;inset-inline-start:54px;bottom:12px;font-size:11px;color:var(--goldl);opacity:.75}
+#qptab{position:fixed;inset-inline:0;bottom:0;z-index:40;display:flex;align-items:center;gap:14px;
+  padding:9px 16px;background:rgba(4,26,20,.93);backdrop-filter:blur(12px);
+  border-top:1px solid rgba(201,162,39,.35);transform:translateY(115%);transition:.35s}
+#qptab.on{transform:none}
+#qptab .qt{flex:1;font-size:13px;color:#e7f0ea;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#qptab .qd{font-size:11.5px;color:var(--goldl);opacity:.85}
+#qptab button{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;
+  border:1px solid rgba(201,162,39,.5);background:rgba(14,70,54,.9);color:#fff}
+#qptab button.on{background:var(--gold);color:#20180a}
+#qptab button svg{width:15px;height:15px}
+#qptab .mini{width:120px;height:4px;border-radius:3px;background:rgba(255,255,255,.18);overflow:hidden}
+#qptab .mini i{display:block;height:100%;width:0;background:var(--gold);transition:.2s}
+#qptX{position:fixed;inset:0;z-index:60;display:flex;align-items:flex-end;justify-content:center;
+  background:rgba(3,18,14,.74);opacity:0;transition:.25s}
+#qptX.on{opacity:1}
+#qptX .xbox{width:min(860px,94vw);background:linear-gradient(160deg,#0d3b2e,#07281f);
+  border:1px solid rgba(201,162,39,.45);border-radius:18px 18px 0 0;padding:20px 22px 18px;
+  transform:translateY(24px);transition:.3s}
+#qptX.on .xbox{transform:none}
+#qptX .xq{font-family:'AmiriX',"Amiri",serif;font-size:clamp(17px,2.6vw,24px);line-height:2;
+  color:var(--goldl);margin-bottom:10px}
+#qptX .xn{font-size:clamp(14px,2vw,17px);line-height:2;color:#eef6f1}
+#qptX .xx{margin-top:16px;padding:8px 20px;border-radius:10px;border:1px solid rgba(201,162,39,.5);
+  color:var(--goldl);font-size:13px}
+.it .nplay{position:static;margin-inline-start:8px;width:30px;height:30px;border-radius:50%;
+  background:rgba(14,70,54,.9);border:1px solid rgba(201,162,39,.5);display:inline-grid;
+  place-items:center;color:#fff;vertical-align:middle}
+.it .nplay svg{width:13px;height:13px}
+.it .nplay.on{background:var(--gold);color:#20180a}
+#sndNote{position:fixed;top:9px;inset-inline-start:50%;transform:translateX(50%);
+  background:rgba(201,162,39,.18);border:1px solid rgba(201,162,39,.45);color:var(--goldl);
+  font-size:12px;padding:6px 12px;border-radius:20px;z-index:41;display:none}
+#sndNote.on{display:block}
 </style>
 </head>
 <body>
+<div id="sndNote">اضغط أي زر في الصفحة لتشغيل التلاوة (سياسة المتصفح)</div>
+<div id="qptab">
+  <button id="qptPrev" title="الآية السابقة"><svg viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg></button>
+  <button id="qptBtn" title="تشغيل/إيقاف"><svg viewBox="0 0 24 24"><path d="M7 4l12 8-12 8z"/></svg></button>
+  <button id="qptNext" title="الآية التالية"><svg viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></button>
+  <div class="qt" id="qptTxt"></div>
+  <div class="mini"><i id="qptProg"></i></div>
+  <span class="qd">تلاوة: سعد الغامدي</span>
+</div>
 <div id="app">
   <div id="bar" style="width:0"></div>
   <header>
-    <a class="hb" href="بوابة-الطالب.html" title="العودة"><svg viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg><span>الدروس</span></a>
+    <a class="hb" href="./بوابة-الطالب.html" title="العودة"><svg viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg><span>الدروس</span></a>
     <h1>تفسير سورة يونس (3-10)</h1>
     <span class="meta">الوحدة 3 · الدرس 6</span>
     <button class="hb" id="btnList" title="كل الشرائح"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
     <button class="hb" id="btnFull" title="ملء الشاشة"><svg viewBox="0 0 24 24"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>
   </header>
 
-  <script src="gate.js" data-no="6" data-part="slides"></script>
+  <script src="./gate.js" data-no="6" data-part="slides"></script>
 
   <div id="stage">
     <div class="bg" id="bg"></div>
@@ -167,7 +244,7 @@ footer{flex-shrink:0;display:flex;align-items:center;gap:10px;padding:10px 16px;
 </div>
 
 <script>
-var LESSON = {"no": 6, "title": "تفسير سورة يونس (3-10)", "unit": 3, "ref": [10, 3, 10], "unitSlug": "سورة يونس", "game": "../لعبة-الوحدة-03-سورة-يونس.html", "exam": "../اختبار-الوحدة-03-سورة-يونس.html", "slides": [{"t": "cover", "title": "تفسير سورة يونس (٣−١٠)", "sub": "الوحدة ٣ · الدرس ٦ · الخلق والتدبير — منازل القمر — الجزاء", "axes": "الخلق والتدبير — منازل القمر — الجزاء", "unit": 3, "no": 6, "ref": [10, 3, 10]}, {"t": "list", "kicker": "أهداف الدرس ومحاوره", "title": "محاور الدرس", "items": ["تفسير سورة يونس (٣−١٠)", "﴿في ستة أيام ثم استوى على العرش﴾: تقرير الخلق والتدبير، والاستواء صفةٌ سبحانه على ما يليق بجلاله.", "﴿ما من شفيعٍ إلا من بعد إذنه﴾: إبطال الشفاعة بغير إذن الله.", "﴿الشمس ضياءً والقمر نورًا وقدّره منازل﴾: نظامٌ لحساب الزمن، وسبقه التعبد لداعة التأمل.", "﴿أولئك مأواهم النار﴾: جزاء الغافل عن لقاء الله الرضيّ بالدنيا.", "المحور القيمي", "تدبّر آيات الكون عبادةً فكرية.", "نواتج التعلّم", "يتلو الآيات تلاوة صحيحة.", "يفسّر المفردات ويستنبط المعاني.", "يوظّف هدي الآيات في سلوكه."]}, {"t": "ayat", "kicker": "الآيات محل التفسير", "title": "الآيات محل التفسير — تفسير سورة يونس (٣−١٠)", "surah": 10, "items": [{"q": "إِنَّ رَبَّكُمُ ٱللَّهُ ٱلَّذِى خَلَقَ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضَ فِى سِتَّةِ أَيَّامٍۢ ثُمَّ ٱسْتَوَىٰ عَلَى ٱلْعَرْشِ ۖ يُدَبِّرُ ٱلْأَمْرَ ۖ مَا مِن شَفِيعٍ إِلَّا مِنۢ بَعْدِ إِذْنِهِۦ ۚ ذَٰلِكُمُ ٱللَّهُ رَبُّكُمْ فَٱعْبُدُوهُ ۚ أَفَلَا تَذَكَّرُونَ", "n": 3}, {"q": "إِلَيْهِ مَرْجِعُكُمْ جَمِيعًۭا ۖ وَعْدَ ٱللَّهِ حَقًّا ۚ إِنَّهُۥ يَبْدَؤُا۟ ٱلْخَلْقَ ثُمَّ يُعِيدُهُۥ لِيَجْزِىَ ٱلَّذِينَ ءَامَنُوا۟ وَعَمِلُوا۟ ٱلصَّٰلِحَٰتِ بِٱلْقِسْطِ ۚ وَٱلَّذِينَ كَفَرُوا۟ لَهُمْ شَرَابٌۭ مِّنْ حَمِيمٍۢ وَعَذَابٌ أَلِيمٌۢ بِمَا كَانُوا۟ يَكْفُرُونَ", "n": 4}, {"q": "هُوَ ٱلَّذِى جَعَلَ ٱلشَّمْسَ ضِيَآءًۭ وَٱلْقَمَرَ نُورًۭا وَقَدَّرَهُۥ مَنَازِلَ لِتَعْلَمُوا۟ عَدَدَ ٱلسِّنِينَ وَٱلْحِسَابَ ۚ مَا خَلَقَ ٱللَّهُ ذَٰلِكَ إِلَّا بِٱلْحَقِّ ۚ يُفَصِّلُ ٱلْءَايَٰتِ لِقَوْمٍۢ يَعْلَمُونَ", "n": 5}]}, {"t": "ayat", "kicker": "الآيات محل التفسير", "title": "الآيات محل التفسير — تفسير سورة يونس (٣−١٠)", "surah": 10, "items": [{"q": "إِنَّ فِى ٱخْتِلَٰفِ ٱلَّيْلِ وَٱلنَّهَارِ وَمَا خَلَقَ ٱللَّهُ فِى ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ لَءَايَٰتٍۢ لِّقَوْمٍۢ يَتَّقُونَ", "n": 6}, {"q": "إِنَّ ٱلَّذِينَ لَا يَرْجُونَ لِقَآءَنَا وَرَضُوا۟ بِٱلْحَيَوٰةِ ٱلدُّنْيَا وَٱطْمَأَنُّوا۟ بِهَا وَٱلَّذِينَ هُمْ عَنْ ءَايَٰتِنَا غَٰفِلُونَ", "n": 7}, {"q": "أُو۟لَٰٓئِكَ مَأْوَىٰهُمُ ٱلنَّارُ بِمَا كَانُوا۟ يَكْسِبُونَ", "n": 8}]}, {"t": "ayat", "kicker": "الآيات محل التفسير", "title": "الآيات محل التفسير — تفسير سورة يونس (٣−١٠)", "surah": 10, "items": [{"q": "إِنَّ ٱلَّذِينَ ءَامَنُوا۟ وَعَمِلُوا۟ ٱلصَّٰلِحَٰتِ يَهْدِيهِمْ رَبُّهُم بِإِيمَٰنِهِمْ ۖ تَجْرِى مِن تَحْتِهِمُ ٱلْأَنْهَٰرُ فِى جَنَّٰتِ ٱلنَّعِيمِ", "n": 9}, {"q": "دَعْوَىٰهُمْ فِيهَا سُبْحَٰنَكَ ٱللَّهُمَّ وَتَحِيَّتُهُمْ فِيهَا سَلَٰمٌۭ ۚ وَءَاخِرُ دَعْوَىٰهُمْ أَنِ ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ", "n": 10}]}, {"t": "hook", "kicker": "التمهيد", "title": "التمهيد: ماذا تُشعرك هذه الصورة؟", "lines": ["تأمّل الصورة: ما الأثر الذي تتركه في نفسك؟", "اربط بينها وبين موضوع الدرس: الخلق والتدبير — منازل القمر — الجزاء", "سؤال التهيئة: لو كانت الآيات تتحدث، فماذا تقول لنا اليوم؟"]}, {"t": "notes", "kicker": "الشرح والتفسير", "title": "الشرح والتفسير", "items": [{"q": "في ستة أيام ثم استوى على العرش", "note": "تقرير الخلق والتدبير، والاستواء صفةٌ سبحانه على ما يليق بجلاله."}, {"q": "ما من شفيعٍ إلا من بعد إذنه", "note": "إبطال الشفاعة بغير إذن الله."}, {"q": "الشمس ضياءً والقمر نورًا وقدّره منازل", "note": "نظامٌ لحساب الزمن، وسبقه التعبد لداعة التأمل."}, {"q": "أولئك مأواهم النار", "note": "جزاء الغافل عن لقاء الله الرضيّ بالدنيا."}, {"q": "", "note": "إعداد المعلم: عمر العيسى — الدراسات الإسلامية / القرآن الكريم وتفسيره ١٤٤٨هـ"}]}, {"t": "dialogue", "kicker": "أسلوب الحوار", "title": "أسلوب الحوار", "lines": [{"who": "", "text": "حوارٌ صفّي يقود إلى الفهم"}, {"who": "المعلم", "text": "لماذا ذُكر القمر وحده بالتقدير بالمنازل؟"}, {"who": "الطالب/المعلم", "text": "لأن العرب كانت به تضبط الشهور والحجّ والصوم، ولأنه أدلّ على الحساب الذي يُدرك."}, {"who": "المعلم", "text": "أين الشفاعة إذًا؟"}, {"who": "الطالب/المعلم", "text": "الشفاعة القائمة بإذن الله: شفاعة النبي ﷺ في الموقف العظيم، والشفاعة لمن أذن الله فيه."}, {"who": "", "text": "قاعدة الحوار: سؤالٌ يفتح الفكر، وجوابٌ مسندٌ بالدليل، واحترامٌ لكل رأي."}, {"who": "", "text": "إعداد المعلم: عمر العيسى — الدراسات الإسلامية / القرآن الكريم وتفسيره ١٤٤٨هـ"}]}, {"t": "story", "kicker": "قصة الدرس", "title": "قصة: راعٍ هيّجه توالي الليل والنهار", "lines": ["القصة وسيلة تثبيت المعنى", "راعٍ في الصحراء كان ينام حيث يجده الليل، ويستيقظ مع بزوغ الفجر. تأمل يومًا في تعاقب الليل والنهار وسير القمر في منازله، فوصل بعقله البسيط إلى أن هذا التدبير الباهر لا يُشارَك فيه سبحانه. أخذ بشهادة التوحيد وجعل تأمله في الآفاق بابًا لقول الله ﴿أفلا تذكرون﴾.", "العبرة من القصة: التأمل في الآفاق والأنفس هدايةٌ للقلب، فالله يقول ﴿يفصّل الآيات لقوم يعلمون﴾.", "إعداد المعلم: عمر العيسى — الدراسات الإسلامية / القرآن الكريم وتفسيره ١٤٤٨هـ"]}, {"t": "journey", "kicker": "رحلة علمية", "title": "رحلة علمية: منازل القمر والحساب", "steps": [{"n": "1", "text": "لاحظ دورة القمر ثلاث ليالٍ وسجّل شكله."}, {"n": "2", "text": "اربط ذلك بـ ﴿وقدّره منازل لتعلموا عدد السنين والحساب﴾."}, {"n": "3", "text": "صِف أثر هذا النظام في حياتنا: تقويم، إمساك، حجّ. مهمة الرحلة: أنشئ مخططًا بسيطًا: الشمس والقمر المنازل عدد السنين والحساب العبادة. إعداد المعلم: عمر العيسى — الدراسات الإسلامية / القرآن الكريم وتفسيره ١٤٤٨هـ"}], "lines": ["الرحلة العلمية: من المعلومة إلى التطبيق"]}, {"t": "list", "kicker": "النشاط والتقويم", "title": "النشاط الصفّي والتقويم", "items": ["عرض مصوّر قصير: هل تعرف كيف يحدد التقويم الهجري بداية الشهر؟", "التقويم الختامي (٣ أسئلة)", "١) ما المعنى المراد من الآية؟", "٢) اذكر دليلًا على ما استنبطت.", "٣) كيف تطبّق الهدي في يومك؟", "الواجب: اكتب ملخصًا في سبعة أسطر يشتمل على: المعنى العام، ومفردةٍ واحدة، وعملٍ تطبيقي.", "وأضف: ماذا تعلمت من الدرس عن نفسك؟ (سطر واحد صادق)."]}, {"t": "end"}]};
+var LESSON = {"no": 6, "title": "تفسير سورة يونس (3-10)", "unit": 3, "ref": [10, 3, 10], "unitSlug": "سورة يونس", "game": "./لعبة-الوحدة-03-سورة-يونس.html", "exam": "./اختبار-الوحدة-03-سورة-يونس.html", "slides": [{"t": "cover", "title": "تفسير سورة يونس (٣−١٠)", "sub": "الوحدة ٣ · الدرس ٦ · الخلق والتدبير — منازل القمر — الجزاء", "axes": "الخلق والتدبير — منازل القمر — الجزاء", "unit": 3, "no": 6, "ref": [10, 3, 10]}, {"t": "list", "kicker": "أهداف الدرس ومحاوره", "title": "محاور الدرس", "items": ["تفسير سورة يونس (٣−١٠)", "﴿في ستة أيام ثم استوى على العرش﴾: تقرير الخلق والتدبير، والاستواء صفةٌ سبحانه على ما يليق بجلاله.", "﴿ما من شفيعٍ إلا من بعد إذنه﴾: إبطال الشفاعة بغير إذن الله.", "﴿الشمس ضياءً والقمر نورًا وقدّره منازل﴾: نظامٌ لحساب الزمن، وسبقه التعبد لداعة التأمل.", "﴿أولئك مأواهم النار﴾: جزاء الغافل عن لقاء الله الرضيّ بالدنيا.", "المحور القيمي", "تدبّر آيات الكون عبادةً فكرية.", "نواتج التعلّم", "يتلو الآيات تلاوة صحيحة.", "يفسّر المفردات ويستنبط المعاني.", "يوظّف هدي الآيات في سلوكه."]}, {"t": "hook", "kicker": "التمهيد", "title": "التمهيد: ماذا تُشعرك هذه الصورة؟", "lines": ["تأمّل الصورة: ما الأثر الذي تتركه في نفسك؟", "اربط بينها وبين موضوع الدرس: الخلق والتدبير — منازل القمر — الجزاء", "سؤال التهيئة: لو كانت الآيات تتحدث، فماذا تقول لنا اليوم؟"]}, {"t": "mushaf", "kicker": "الآيات محل التفسير", "title": "الآيات محل التفسير — تفسير سورة يونس (3-10)", "surah": 10, "items": [{"n": 3, "q": "إِنَّ رَبَّكُمُ ٱللَّهُ ٱلَّذِى خَلَقَ ٱلسَّمَوَتِ وَٱلْأَرْضَ فِى سِتَّةِ أَيَّامٍ ثُمَّ ٱسْتَوَى عَلَى ٱلْعَرْشِ  يُدَبِّرُ ٱلْأَمْرَ  مَا مِن شَفِيعٍ إِلَّا مِن بَعْدِ إِذْنِهِ  ذَلِكُمُ ٱللَّهُ رَبُّكُمْ فَٱعْبُدُوهُ  أَفَلَا تَذَكَّرُونَ", "note": ""}, {"n": 4, "q": "إِلَيْهِ مَرْجِعُكُمْ جَمِيعًا  وَعْدَ ٱللَّهِ حَقًّا  إِنَّهُ يَبْدَؤُا ٱلْخَلْقَ ثُمَّ يُعِيدُهُ لِيَجْزِىَ ٱلَّذِينَ ءَامَنُوا وَعَمِلُوا ٱلصَّلِحَتِ بِٱلْقِسْطِ  وَٱلَّذِينَ كَفَرُوا لَهُمْ شَرَابٌ مِّنْ حَمِيمٍ وَعَذَابٌ أَلِيمٌ بِمَا كَانُوا يَكْفُرُونَ", "note": ""}, {"n": 5, "q": "هُوَ ٱلَّذِى جَعَلَ ٱلشَّمْسَ ضِيَاءً وَٱلْقَمَرَ نُورًا وَقَدَّرَهُ مَنَازِلَ لِتَعْلَمُوا عَدَدَ ٱلسِّنِينَ وَٱلْحِسَابَ  مَا خَلَقَ ٱللَّهُ ذَلِكَ إِلَّا بِٱلْحَقِّ  يُفَصِّلُ ٱلْءَايَتِ لِقَوْمٍ يَعْلَمُونَ", "note": ""}, {"n": 6, "q": "إِنَّ فِى ٱخْتِلَفِ ٱلَّيْلِ وَٱلنَّهَارِ وَمَا خَلَقَ ٱللَّهُ فِى ٱلسَّمَوَتِ وَٱلْأَرْضِ لَءَايَتٍ لِّقَوْمٍ يَتَّقُونَ", "note": ""}, {"n": 7, "q": "إِنَّ ٱلَّذِينَ لَا يَرْجُونَ لِقَاءَنَا وَرَضُوا بِٱلْحَيَوةِ ٱلدُّنْيَا وَٱطْمَأَنُّوا بِهَا وَٱلَّذِينَ هُمْ عَنْ ءَايَتِنَا غَفِلُونَ", "note": ""}, {"n": 8, "q": "أُولَئِكَ مَأْوَىهُمُ ٱلنَّارُ بِمَا كَانُوا يَكْسِبُونَ", "note": "جزاء الغافل عن لقاء الله الرضيّ بالدنيا."}, {"n": 9, "q": "إِنَّ ٱلَّذِينَ ءَامَنُوا وَعَمِلُوا ٱلصَّلِحَتِ يَهْدِيهِمْ رَبُّهُم بِإِيمَنِهِمْ  تَجْرِى مِن تَحْتِهِمُ ٱلْأَنْهَرُ فِى جَنَّتِ ٱلنَّعِيمِ", "note": ""}, {"n": 10, "q": "دَعْوَىهُمْ فِيهَا سُبْحَنَكَ ٱللَّهُمَّ وَتَحِيَّتُهُمْ فِيهَا سَلَمٌ  وَءَاخِرُ دَعْوَىهُمْ أَنِ ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَلَمِينَ", "note": ""}], "audio": "./audio/mish/d06.mp3", "timing": [{"n": 3, "start": 0.0}, {"n": 4, "start": 28.86}, {"n": 5, "start": 64.36}, {"n": 6, "start": 93.46}, {"n": 7, "start": 107.75}, {"n": 8, "start": 124.13}, {"n": 9, "start": 134.32}, {"n": 10, "start": 152.94}], "total": 168.33}, {"t": "notes", "kicker": "الشرح والتفسير", "title": "الشرح والتفسير", "items": [{"q": "في ستة أيام ثم استوى على العرش", "note": "تقرير الخلق والتدبير، والاستواء صفةٌ سبحانه على ما يليق بجلاله."}, {"q": "ما من شفيعٍ إلا من بعد إذنه", "note": "إبطال الشفاعة بغير إذن الله."}, {"q": "الشمس ضياءً والقمر نورًا وقدّره منازل", "note": "نظامٌ لحساب الزمن، وسبقه التعبد لداعة التأمل."}, {"q": "أولئك مأواهم النار", "note": "جزاء الغافل عن لقاء الله الرضيّ بالدنيا.", "n": 8}, {"q": "", "note": "إعداد المعلم: عمر العيسى — الدراسات الإسلامية / القرآن الكريم وتفسيره ١٤٤٨هـ"}]}, {"t": "dialogue", "kicker": "أسلوب الحوار", "title": "أسلوب الحوار", "lines": [{"who": "", "text": "حوارٌ صفّي يقود إلى الفهم"}, {"who": "المعلم", "text": "لماذا ذُكر القمر وحده بالتقدير بالمنازل؟"}, {"who": "الطالب/المعلم", "text": "لأن العرب كانت به تضبط الشهور والحجّ والصوم، ولأنه أدلّ على الحساب الذي يُدرك."}, {"who": "المعلم", "text": "أين الشفاعة إذًا؟"}, {"who": "الطالب/المعلم", "text": "الشفاعة القائمة بإذن الله: شفاعة النبي ﷺ في الموقف العظيم، والشفاعة لمن أذن الله فيه."}, {"who": "", "text": "قاعدة الحوار: سؤالٌ يفتح الفكر، وجوابٌ مسندٌ بالدليل، واحترامٌ لكل رأي."}, {"who": "", "text": "إعداد المعلم: عمر العيسى — الدراسات الإسلامية / القرآن الكريم وتفسيره ١٤٤٨هـ"}]}, {"t": "story", "kicker": "قصة الدرس", "title": "قصة: راعٍ هيّجه توالي الليل والنهار", "lines": ["القصة وسيلة تثبيت المعنى", "راعٍ في الصحراء كان ينام حيث يجده الليل، ويستيقظ مع بزوغ الفجر. تأمل يومًا في تعاقب الليل والنهار وسير القمر في منازله، فوصل بعقله البسيط إلى أن هذا التدبير الباهر لا يُشارَك فيه سبحانه. أخذ بشهادة التوحيد وجعل تأمله في الآفاق بابًا لقول الله ﴿أفلا تذكرون﴾.", "العبرة من القصة: التأمل في الآفاق والأنفس هدايةٌ للقلب، فالله يقول ﴿يفصّل الآيات لقوم يعلمون﴾.", "إعداد المعلم: عمر العيسى — الدراسات الإسلامية / القرآن الكريم وتفسيره ١٤٤٨هـ"]}, {"t": "journey", "kicker": "رحلة علمية", "title": "رحلة علمية: منازل القمر والحساب", "steps": [{"n": "1", "text": "لاحظ دورة القمر ثلاث ليالٍ وسجّل شكله."}, {"n": "2", "text": "اربط ذلك بـ ﴿وقدّره منازل لتعلموا عدد السنين والحساب﴾."}, {"n": "3", "text": "صِف أثر هذا النظام في حياتنا: تقويم، إمساك، حجّ. مهمة الرحلة: أنشئ مخططًا بسيطًا: الشمس والقمر المنازل عدد السنين والحساب العبادة. إعداد المعلم: عمر العيسى — الدراسات الإسلامية / القرآن الكريم وتفسيره ١٤٤٨هـ"}], "lines": ["الرحلة العلمية: من المعلومة إلى التطبيق"]}, {"t": "list", "kicker": "النشاط والتقويم", "title": "النشاط الصفّي والتقويم", "items": ["عرض مصوّر قصير: هل تعرف كيف يحدد التقويم الهجري بداية الشهر؟", "التقويم الختامي (٣ أسئلة)", "١) ما المعنى المراد من الآية؟", "٢) اذكر دليلًا على ما استنبطت.", "٣) كيف تطبّق الهدي في يومك؟", "الواجب: اكتب ملخصًا في سبعة أسطر يشتمل على: المعنى العام، ومفردةٍ واحدة، وعملٍ تطبيقي.", "وأضف: ماذا تعلمت من الدرس عن نفسك؟ (سطر واحد صادق)."]}, {"t": "end"}]};
 var SURAH = 0;
 var Icons = {
   play:'<svg viewBox="0 0 24 24"><path d="M7 4l12 8-12 8z"/></svg>',
@@ -178,6 +255,8 @@ var AR = function(n){ return String(n).replace(/[0-9]/g, function(d){ return '٠
 var esc = function(t){ return String(t==null?'':t).replace(/[&<>"]/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); };
 
 var S = LESSON.slides, i = 0, audio = null, playing = null;
+function fmtT(t){ t=Math.max(0,t|0); var m=(t/60)|0, sec=t%60;
+  return AR(m)+':'+(sec<10?'٠':'')+AR(sec); }
 
 /* ─── بناء HTML لكل شريحة ─── */
 function render(){
@@ -196,11 +275,18 @@ function render(){
     return '<button class="lcard" data-k="'+k+'"><span class="k">'+(k+1)+' · '+esc(label(s))+'</span>'+esc(s.title||label(s))+'</button>';
   }).join('');
   bindAudio();
+  qptBind();
+  document.getElementById('slides').addEventListener('click', function(e){
+    var ay = e.target.closest ? e.target.closest('.ay') : null;
+    if (!ay || (e.target.closest && e.target.closest('.play'))) return;
+    var a = ay.dataset.a ? JSON.parse(ay.dataset.a) : null;
+    if (a && a.note){ qptStop(); qptExplain(esc(a.note), esc(a.q||'')); }
+  });
   show(0, true);
 }
 
 function slideHTML(s, k){
-  var bg = '<div class="bgfade" style="position:absolute;inset:0;background:url(\'../img-'+BG[k%BG.length]+'.jpg\') center/cover;opacity:.16"></div>';
+  var bg = '<div class="bgfade" style="position:absolute;inset:0;background:url(\'./img-'+BG[k%BG.length]+'.jpg\') center/cover;opacity:.16"></div>';
   var inner = '';
   if (s.t==='cover'){
     inner = '<div class="cover" style="display:flex;flex-direction:column;align-items:center;text-align:center;width:100%">'+
@@ -214,23 +300,28 @@ function slideHTML(s, k){
       '<div class="items">'+ (s.items||[]).map(function(x,n){
         return '<div class="it" style="animation-delay:'+(0.1+n*0.06)+'s"><b>'+(n+1)+'</b><span>'+esc(x)+'</span></div>';
       }).join('') +'</div>';
-  } else if (s.t==='ayat'){
-    inner = '<div class="kick">'+esc(s.kicker)+'</div><div class="stitle">'+esc(s.title)+'</div><div class="ayat">'+
-      (s.items||[]).map(function(a,n){
-        if (a.q===null) return '<div class="ay" style="animation-delay:'+(0.08+n*0.05)+'s"><div class="qt">'+esc(a.raw)+'</div></div>';
-        var url = (a.n && s.surah) ? ('https://everyayah.com/data/Ghamadi_40kbps/'+pad(s.surah)+pad(a.n)+'.mp3') : '';
-        return '<div class="ay" style="animation-delay:'+(0.08+n*0.05)+'s">'+
-          '<span class="num">'+AR(a.n||'')+'</span>'+
-          '<div class="qt">﴿'+esc(a.q)+'﴾</div>'+
-          (url ? '<button class="play" data-src="'+url+'">'+Icons.play+'</button>' : '')+
-          '</div>';
+  } else if (s.t==='mushaf'){
+    var verses = (s.items||[]).map(function(a){
+      return '<span class="v" data-n="'+a.n+'">﴿'+esc(a.q)+'﴾<span class="vnum">'+AR(a.n)+'</span></span>';
+    }).join(' ');
+    inner = '<div class="kick">'+esc(s.kicker)+'</div><div class="stitle">'+esc(s.title)+'</div>'+
+      '<div class="qctl">'+
+        '<button class="big" id="qPlay" data-src="'+esc(s.audio||'')+'">'+Icons.play+'<span>تشغيل تلاوة المقطع كاملًا</span></button>'+
+        '<div class="mt">سعد الغامدي · '+AR((s.items||[]).length)+' آية</div>'+
+        '<div class="bar"><i id="qBar"></i></div><span class="clk" id="qClk">٠:٠٠ / '+fmtT(s.total||0)+'</span>'+
+      '</div>'+
+      '<div class="mush"><div class="txt">'+verses+'</div></div>'+
+      '<div class="scr">'+(s.items||[]).map(function(a){
+        return '<b data-n="'+a.n+'">'+AR(a.n)+'</b>';
       }).join('')+'</div>';
   } else if (s.t==='notes'){
     inner = '<div class="kick">'+esc(s.kicker)+'</div><div class="stitle">'+esc(s.title)+'</div>'+
       '<div class="items">'+(s.items||[]).map(function(x,n){
         return '<div class="it" style="animation-delay:'+(0.1+n*0.07)+'s"><span>'+
           (x.q ? '<span style="font-family:AmiriX,serif;color:#f2dfa4;display:block;font-size:1.06em;margin-bottom:3px">﴿'+esc(x.q)+'﴾</span>' : '')+
-          esc(x.note)+'</span></div>';
+          esc(x.note)+
+          (x.n && LESSON.ref ? '<button class="play nplay" data-src="'+qptURL(LESSON.ref[0], x.n)+'">'+Icons.play+'</button>' : '')+
+          '</span></div>';
       }).join('')+'</div>';
   } else if (s.t==='hook'){
     inner = '<div class="kick">'+esc(s.kicker)+'</div><div class="stitle">'+esc(s.title)+'</div>'+
@@ -262,7 +353,7 @@ function slideHTML(s, k){
       '<div class="acts">'+
         '<a class="pri" href="'+esc(LESSON.game)+'">اللعبة</a>'+
         '<a href="'+esc(LESSON.exam)+'">الاختبار</a>'+
-        '<a href="بوابة-الطالب.html">كل الدروس</a>'+
+        '<a href="./بوابة-الطالب.html">كل الدروس</a>'+
       '</div></div>';
   }
   return '<div class="slide s'+k+'" data-k="'+k+'">'+bg+inner+'</div>';
@@ -287,7 +378,7 @@ function show(n, silent){
   document.getElementById('next').disabled = (i===S.length-1);
   document.getElementById('bar').style.width = ((i+1)/S.length*100)+'%';
   var bg = document.getElementById('bg');
-  bg.style.backgroundImage = "url('../img-"+BG[i%BG.length]+".jpg')";
+  bg.style.backgroundImage = "url('./img-"+BG[i%BG.length]+".jpg')";
   var sb = document.getElementById('startBtn');
   if (sb) sb.onclick = function(){ show(i+1); };
 }
@@ -312,6 +403,112 @@ function stopAudio(){
   if (audio){ try{ audio.pause(); }catch(e){} audio = null; }
   if (playing){ playing.classList.remove('on'); playing.innerHTML = Icons.play; playing = null; }
 }
+
+
+/* ===== QPT AUTO-AUDIO ENGINE (per-ayah, unused in mushaf) ===== */
+var qptQ=[], qptI=0, qptA=null, qptOn=false;
+function qptP3(x){ return ('00'+x).slice(-3); }
+function qptURL(su,n){ return './audio/s'+qptP3(su)+qptP3(n)+'.mp3'; }
+function qptBar(on){ var b=document.getElementById('qptab'); if(b) b.classList.toggle('on',!!on); }
+function qptTxt(t){ var e=document.getElementById('qptTxt'); if(e) e.textContent=t||''; }
+function qptNote(on){ var e=document.getElementById('sndNote'); if(e) e.classList.toggle('on',!!on); }
+function qptProg(p){ var e=document.getElementById('qptProg'); if(e) e.style.width=(p*100)+'%'; }
+function qptIcon(k){ var b=document.getElementById('qptBtn'); if(!b) return;
+  b.innerHTML = k==='pause' ? Icons.pause : Icons.play;
+  b.classList.toggle('on', k==='pause'); }
+function qptStop(){ if(qptA){ try{ qptA.pause(); }catch(e){} qptA=null; } qptIcon('play'); }
+function qptPlayIdx(k){
+  if(!qptQ.length) return;
+  qptI = Math.max(0, Math.min(k, qptQ.length-1));
+  var it = qptQ[qptI];
+  qptStop();
+  qptA = new Audio(qptURL(it.su, it.n));
+  qptA.preload='auto'; qptOn=true; qptIcon('pause');
+  qptTxt('الآية '+AR(it.n)+(qptQ.length>1?' · '+AR(qptI+1)+'/'+AR(qptQ.length):''));
+  qptA.ontimeupdate=function(){ if(qptA&&qptA.duration) qptProg(qptA.currentTime/qptA.duration); };
+  qptA.onended=function(){ if(qptI<qptQ.length-1) qptPlayIdx(qptI+1); else { qptStop(); qptProg(0); } };
+  var pr=qptA.play(); if(pr&&pr.catch) pr.catch(function(){ qptIcon('play'); qptNote(true); });
+}
+function qptToggle(){ if(qptOn&&qptA){ qptStop(); qptOn=false; return; } qptPlayIdx(qptI); }
+function qptAutoplay(list){
+  qptQ = list||[]; qptI = 0;
+  if(!qptQ.length){ qptStop(); qptBar(false); qptTxt(''); qptProg(0); return; }
+  qptBar(true); qptProg(0); qptPlayIdx(0);
+}
+function qptBind(){
+  var b=document.getElementById('qptBtn'), p=document.getElementById('qptPrev'), n=document.getElementById('qptNext');
+  if(b) b.onclick=function(){ qptNote(false); qptToggle(); };
+  if(p) p.onclick=function(){ qptNote(false); qptPlayIdx(qptI-1); };
+  if(n) n.onclick=function(){ qptNote(false); qptPlayIdx(qptI+1); };
+  ['pointerdown','keydown','touchstart'].forEach(function(ev){
+    document.addEventListener(ev, function(){ qptNote(false); if(qptOn&&!qptA) qptPlayIdx(qptI); },
+      {once:true, passive:true});
+  });
+}
+function qptExplain(note, ayah){
+  var o=document.getElementById('qptX'); if(o) o.remove();
+  var d=document.createElement('div'); d.id='qptX';
+  d.innerHTML='<div class="xbox">'+(ayah?'<div class="xq">﴿'+ayah+'﴾</div>':'')+
+    '<div class="xn">'+note+'</div><button class="xx">إغلاق</button></div>';
+  d.onclick=function(e){ if(e.target===d || e.target.className==='xx'){ qptStop(); d.remove(); } };
+  document.body.appendChild(d); setTimeout(function(){ d.classList.add('on'); },10);
+}
+
+
+/* ===== QPT-SURA-PLAYER ===== */
+var qS = null, qTim = [], qSlide = null, qRaf = 0;
+function qStopSura(){
+  if(qS){ try{ qS.pause(); }catch(e){} qS=null; }
+  if(qRaf) cancelAnimationFrame(qRaf), qRaf=0;
+}
+function qMark(n){
+  document.querySelectorAll('.mush .v').forEach(function(v){ v.classList.toggle('cur', v.dataset.n==String(n)); });
+  document.querySelectorAll('.scr b').forEach(function(b){ b.classList.toggle('cur', b.dataset.n==String(n)); });
+}
+function qSeek(sec){
+  if(!qS) return;
+  qS.currentTime = sec;
+  if(qS.paused) qS.play().catch(function(){});
+}
+function qTick(){
+  if(!qS) return;
+  var t=qS.currentTime, cur=null;
+  for(var k=0;k<qTim.length;k++){ if(t >= qTim[k].start) cur=qTim[k].n; }
+  if(cur!==undefined) qMark(cur);
+  var bar=document.getElementById('qBar'), clk=document.getElementById('qClk');
+  if(bar) bar.style.width = (qS.duration ? (t/qS.duration*100) : 0)+'%';
+  if(clk) clk.textContent = fmtT(t)+' / '+fmtT(qS.duration||0);
+  if(!qS.paused) qRaf = requestAnimationFrame(qTick);
+}
+function qPlaySura(btn, sl){
+  if(qS && qSlide===sl){ if(qS.paused){ qS.play().catch(function(){}); qRaf=requestAnimationFrame(qTick); } else qStopSura(); return; }
+  qStopSura();
+  qSlide = sl; qTim = sl.timing || [];
+  qS = new Audio(sl.audio);
+  qS.preload='auto';
+  qS.onended = function(){ qMark(0); qStopSura(); };
+  qS.play().catch(function(){ var n=document.getElementById('sndNote'); if(n) n.classList.add('on'); });
+  qRaf = requestAnimationFrame(qTick);
+}
+document.addEventListener('click', function(e){
+  var b = e.target.closest ? e.target.closest('#qPlay') : null;
+  if(b){ e.preventDefault(); qPlaySura(b, S[i]); return; }
+  var v = e.target.closest ? e.target.closest('.mush .v') : null;
+  if(v){
+    var n = v.dataset.n, sl = S[i];
+    var a = (sl.items||[]).filter(function(x){ return String(x.n)===String(n); })[0];
+    if(a && a.note){ qStopSura(); qptExplain(esc(a.note), esc(a.q)); return; }
+    var tm = (sl.timing||[]).filter(function(x){ return String(x.n)===String(n); })[0];
+    if(tm) qSeek(tm.start);
+    return;
+  }
+  var scr = e.target.closest ? e.target.closest('.scr b') : null;
+  if(scr){ var n2=scr.dataset.n, sl2=S[i];
+    var tm2=(sl2.timing||[]).filter(function(x){ return String(x.n)===String(n2); })[0];
+    if(tm2) qSeek(tm2.start);
+  }
+});
+/* QPT-SURA-PLAYER-END */
 
 document.getElementById('next').onclick = next;
 document.getElementById('prev').onclick = prev;
