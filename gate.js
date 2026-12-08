@@ -117,8 +117,11 @@
     : fetchRows("/rest/v1/units?select=unit,name,game,exam&unit=eq." + encodeURIComponent(unit),
                 "qpt_units_cache", okUnit);
 
+  /* مهلة قصوى: لا نُجمّد الصفحة أكثر من ٤ ثوانٍ كائنة الشبكة */
+  p = Promise.race([p, new Promise(function(res){ setTimeout(res, 4000, null); })]);
+
   p.then(function (allowed) {
-    if (allowed) return;
+    if (allowed || allowed === null) return;
     if (no) deny("لم يعتمد المعلم هذا الدرس بعد", "يمكنك متابعة بقية الدروس المعتمدة، أو مراجعة معلمك لفتحه.");
     else if (part === "game") deny("اللعبة غير متاحة حاليًا", "لم يفتح المعلم لعبة هذه الوحدة بعد.");
     else deny("الاختبار غير متاح حاليًا", "لم يفتح المعلم اختبار هذه الوحدة بعد.");
